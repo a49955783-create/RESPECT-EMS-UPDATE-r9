@@ -1,0 +1,31 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+    <title>تحديث مركز العمليات للصحة</title>
+    <link rel="icon" type="image/png" href="/logo-left.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <div id="intro" class="intro-overlay">
+      <img class="intro-watermark intro-right" src="/logo-right.png" alt="logo"/>
+      <div class="intro-glow"></div>
+      <div class="intro-card">
+        <img class="intro-logo" src="/logo-left.png" alt="EMS" />
+        <div class="intro-title">EMS</div>
+        <div class="intro-sub">مستشفى ريسبكت</div>
+      </div>
+    </div>
+    <script>
+      setTimeout(()=>{
+        const el = document.getElementById('intro');
+        if(el){ el.style.transition='opacity .5s'; el.style.opacity='0'; setTimeout(()=> el.remove(), 450); }
+      }, 1600);
+    </script>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
